@@ -1,3 +1,5 @@
+# vi: ft=sh
+
 export PATH=$HOME/.local/bin:$PATH
 export SOY_HOME=$HOME/soy
 

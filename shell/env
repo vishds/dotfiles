@@ -1,0 +1,21 @@
+export PATH=$HOME/.local/bin:$PATH
+export SOY_HOME=$HOME/soy
+
+export ODIN_HOME=$SOY_HOME/odin-linux-amd64-nightly+2025-11-04
+export PATH=$ODIN_HOME:$PATH
+
+export GOROOT=$SOY_HOME/go1.25.4
+export GOPATH=$SOY_HOME/gopath
+export GOBIN=$GOPATH/bin
+export PATH=$GOBIN:$PATH
+export PATH=$GOROOT/bin:$PATH
+
+export RUSTUP_HOME=$SOY_HOME/rustup
+export CARGO_HOME=$SOY_HOME/cargo
+export PATH=$CARGO_HOME/bin:$PATH
+
+export TEXDIR=$SOY_HOME/tex/2025
+export PATH=$TEXDIR/bin/x86_64-linux:$PATH
+
+export EDITOR=nvim
+export VISUAL=nvim

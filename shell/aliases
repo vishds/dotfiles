@@ -1,0 +1,36 @@
+alias vi=nvim
+alias ls="ls --color=auto"
+alias ll="ls -la"
+alias gst="git status"
+alias ff=fastfetch
+
+# Fuzzy finding
+
+export FZF_DEFAULT_OPTS="--height 20% --layout=reverse --inline-info"
+
+# Not going with fancy shell integrations at the moment
+
+wk() {
+    local workdir="$HOME/work"
+    cd "$workdir" || return
+
+    local project=$(
+        find . -mindepth 1 -maxdepth 1 -type d |
+        fzf
+    )
+
+    if [ -n "$project" ]; then
+        cd "$project" || return
+    fi
+}
+
+oh() {
+    local cfgfile=$(
+        find $HOME/.config -mindepth 1 -maxdepth 2 -type f |
+        fzf
+    )
+
+    if [ -n "$cfgfile" ]; then
+        nvim "$cfgfile" || return
+    fi
+}

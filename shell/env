@@ -19,5 +19,10 @@ export PATH=$CARGO_HOME/bin:$PATH
 export TEXDIR=$SOY_HOME/tex/2025
 export PATH=$TEXDIR/bin/x86_64-linux:$PATH
 
+export PSQLRC=$XDG_CONFIG_HOME/pg/psqlrc
+export PSQL_HISTORY=$XDG_STATE_HOME/psql_history
+export PGPASSFILE=$XDG_CONFIG_HOME/pg/pgpass
+export PGSERVICEFILE=$XDG_CONFIG_HOME/pg/pg_service.conf
+
 export EDITOR=nvim
 export VISUAL=nvim

@@ -11,6 +11,9 @@ export SOY_HOME=$HOME/soy
 export ODIN_HOME=$SOY_HOME/odin-linux-amd64-nightly+2025-11-04
 export PATH=$ODIN_HOME:$PATH
 
+export ZIG_HOME=$SOY_HOME/zig-x86_64-linux-0.16.0-dev.2261+d6b3dd25a
+export PATH=$ZIG_HOME:$PATH
+
 export GOROOT=$SOY_HOME/go1.25.4
 export GOPATH=$SOY_HOME/gopath
 export GOBIN=$GOPATH/bin

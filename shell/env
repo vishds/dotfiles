@@ -24,6 +24,9 @@ export RUSTUP_HOME=$SOY_HOME/rustup
 export CARGO_HOME=$SOY_HOME/cargo
 export PATH=$CARGO_HOME/bin:$PATH
 
+export BUN_INSTALL=$HOME/soy/bun
+export PATH=$BUN_INSTALL/bin:$PATH
+
 export TEXDIR=$SOY_HOME/tex/2025
 export PATH=$TEXDIR/bin/x86_64-linux:$PATH
 

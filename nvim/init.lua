@@ -76,8 +76,22 @@ vim.lsp.config["ty"] = {
     root_markers = {"pyproject.toml", ".git"},
 }
 
+vim.lsp.config["typescript-language-server"] = {
+    cmd = {"bunx", "typescript-language-server", "--stdio"},
+    filetypes = {
+        "javascript",
+        "javascriptreact",
+        "javascript.jsx",
+        "typescript",
+        "typescriptreact",
+        "typescript.tsx",
+    },
+    root_markers = {"package.json", ".git"},
+}
+
 vim.lsp.enable("pylsp")
 vim.lsp.enable("ruff")
 vim.lsp.enable("ty")
+vim.lsp.enable("typescript-language-server")
 
 vim.diagnostic.config({virtual_lines = true})
